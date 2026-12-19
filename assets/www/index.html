@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#5b5b5b">
+<title>NIGHT MUSIC</title>
+<link rel="stylesheet" href="style.css?v=0.1.0">
+</head>
+<body>
+
+<!-- 启动页 -->
+<div class="splash" id="splash">
+  <img src="icons/splash.png" alt="NIGHT MUSIC">
+  <div class="splash-bar"><i></i></div>
+</div>
+
+<!-- 导航 -->
+<header class="nav" id="nav" data-style="cap" data-alpha="trans">
+  <div class="nav-inner">
+    <span class="nav-bg" aria-hidden="true"></span>
+    <div class="nav-a">
+      <img class="nav-brand" src="icons/night_logo.png" alt="NIGHT">
+      <nav class="nav-tabs">
+        <button class="tab is-on" data-view="home">首页</button>
+        <button class="tab" data-view="roam">漫游</button>
+        <button class="tab" data-view="search">搜索</button>
+      </nav>
+    </div>
+    <div class="nav-b">
+      <button class="nav-gear" id="btn-settings"><img src="icons/gear_w.png" alt="设置"></button>
+    </div>
+  </div>
+</header>
+
+<!-- 首页 -->
+<main class="view is-on" id="view-home">
+  <div class="home" id="home">
+    <section class="pcard" id="pcard">
+      <div class="pcard-cover"><img id="hc-art" alt=""></div>
+      <div class="pcard-body">
+        <div class="pcard-lyrics" id="hc-lyrics"></div>
+        <div class="pcard-meta"><h2 id="hc-title">Night Signal</h2><p id="hc-artist">NIGHT MUSIC</p></div>
+      </div>
+      <button class="pcard-play" id="hc-play"><img src="icons/pause_w.png" id="hc-icon" alt="播放"></button>
+    </section>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</main>
+
+<!-- 漫游 -->
+<main class="view" id="view-roam">
+  <div class="roam-stage" id="roam-stage">
+    <div class="roam-grid" id="roam-grid"></div>
+  </div>
+</main>
+
+<!-- 搜索 -->
+<main class="view" id="view-search">
+  <div class="search-wrap">
+    <div class="search-bar">
+      <img src="icons/search_b.png" class="mag" alt="">
+      <input id="q" type="search" placeholder="搜索歌曲、歌手或专辑" autocomplete="off">
+      <button class="search-go" id="btn-search">搜索</button>
+    </div>
+    
+  </div>
+  <div class="results" id="results"></div>
+  <div class="empty" id="empty-search" hidden><p>没找到</p><span>换个词或音源试试</span></div>
+</main>
+
+<!-- 播放器页 -->
+<section class="player" id="player" hidden>
+  <div class="player-bg" id="player-bg"></div>
+  <div class="player-left" id="player-left">
+    <div class="cover-stage" id="cover-stage">
+      <div class="album" id="album">
+        <div class="album-plate pl5"></div>
+        <div class="album-plate pl4"></div>
+        <div class="album-plate pl3"></div>
+        <div class="album-plate pl2"></div>
+        <div class="album-plate pl1"></div>
+        <div class="album-front"><img class="cover" id="p-art" alt=""><i class="album-gloss" id="album-gloss"></i></div>
+      </div>
+    </div>
+    <h1 class="p-title" id="p-title">歌曲名</h1>
+    <div class="p-artist" id="p-artist">歌手名</div>
+  </div>
+  <div class="p-lyrics" id="p-lyrics"></div>
+  <div class="p-bar">
+    <span class="ptime" id="t-cur">00:00</span>
+    <button class="pbtn" id="btn-prev"><img src="icons/play_w.png" class="flip" alt="上一首"></button>
+    <button class="pbtn mode" id="btn-mode" title="播放模式"></button>
+    <button class="pbtn big" id="btn-play"><img id="ic-play" src="icons/pause_w.png" alt="播放"></button>
+    <button class="pbtn" id="btn-queue"><img src="icons/list_w.png" alt="列表"></button>
+    <button class="pbtn" id="btn-next"><img src="icons/play_w.png" alt="下一首"></button>
+    <span class="ptime right" id="t-total">00:00</span>
+    <div class="seeker" id="seeker"><div class="fill" id="fill"></div></div>
+  </div>
+  <button class="p-back" id="btn-close" aria-label="返回"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+</section>
+
+<!-- 歌单详情 -->
+<section class="playlist" id="playlist" hidden>
+  <div class="pl-head">
+    <h1 id="pl-title">歌单名</h1>
+    <button class="pl-close" id="pl-close">✕</button>
+  </div>
+  <div class="pl-stage" id="pl-stage"></div>
+  <div class="pl-shelf-title" id="pl-shelf-title" hidden></div>
+</section>
+
+<!-- 设置 -->
+<section class="settings" id="settings" hidden>
+  <h1 class="set-title">设置</h1>
+  <aside class="set-menu" id="set-menu">
+    <button class="set-item" data-panel="platform"><img src="icons/user_b.png" alt="">平台</button>
+    <button class="set-item is-on" data-panel="ui"><img src="icons/grid_b.png" alt="">界面设置</button>
+    <button class="set-item" data-panel="ai"><img src="icons/ai_b.png" alt="">AI 功能</button>
+    <button class="set-item" data-panel="about"><img src="icons/info_b.png" alt="">关于</button>
+    <span class="set-indicator" id="set-indicator"></span>
+  </aside>
+  <div class="set-panel" id="set-panel"></div>
+  <button class="set-close" id="set-close">✕</button>
+</section>
+
+<!-- 队列 -->
+<aside class="sheet" id="sheet" hidden>
+  <div class="sheet-head"><b>播放列表</b><button id="sheet-close">关闭</button></div>
+  <div class="sheet-body" id="sheet-body"></div>
+</aside>
+
+<!-- 登录 -->
+<div class="modal" id="login" hidden>
+  <div class="modal-mask" id="login-mask"></div>
+  <div class="modal-card">
+    <div class="modal-head"><b>扫码登录</b><button id="login-close">✕</button></div>
+    <div class="login-tabs" id="login-tabs">
+      <button class="chip is-on" data-p="netease">网易云</button>
+      <button class="chip" data-p="qq">QQ 音乐</button>
+    </div>
+    <div class="qr-wrap" id="qr-wrap"><canvas id="qr" width="440" height="440"></canvas><img id="qr-img" alt=""><div class="qr-scan"></div></div>
+    <p class="qr-tip" id="qr-tip">打开网易云音乐 App → 扫一扫，确认后自动登录</p>
+    <button class="btn wide" id="login-cancel">稍后再说</button>
+    <div class="qr-note" id="qr-note"></div>
+    <pre class="qr-log" id="qr-log"></pre>
+  </div>
+</div>
+
+
+<audio id="audio" preload="metadata"></audio>
+<script src="qrcode.js"></script>
+<script src="app.js?v=0.1.0"></script>
+</body>
+</html>
