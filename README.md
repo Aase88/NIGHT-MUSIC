@@ -16,10 +16,10 @@ NIGHT MUSIC 是一个以深色和高亮青柠色为视觉语言的音乐播放�
 
 ## 下载
 
-| 平台 | 最新构建 | 大小 | 说明 |
-| --- | --- | --- | --- |
-| Windows 10/11 x64 | [NIGHT_MUSIC_Setup_0.4.0.exe](https://github.com/linyu1334/NIGHT-MUSIC/releases/latest/download/NIGHT_MUSIC_Setup_0.4.0.exe) | 约 50 MB | Inno Setup 安装包，当前用户安装，可选桌面快捷方式 |
-| Android | [NIGHT_MUSIC_0.2.0_Android_Landscape.apk](https://github.com/linyu1334/NIGHT-MUSIC/releases/latest/download/NIGHT_MUSIC_0.2.0_Android_Landscape.apk) | 约 620 KB | 手机横屏版，仅横屏（sensorLandscape），minSdk 24 / targetSdk 34 |
+| 平台 | 最新构建 | 说明 |
+| --- | --- | --- |
+| Windows 10/11 x64 | [NIGHT_MUSIC_Setup_0.4.0.exe](https://github.com/linyu1334/NIGHT-MUSIC/releases/latest/download/NIGHT_MUSIC_Setup_0.4.0.exe) | Inno Setup 安装包（约 50 MB），当前用户安装，可选桌面快捷方式 |
+| Android | [NIGHT_MUSIC_0.2.0_Android_Landscape.apk](https://github.com/linyu1334/NIGHT-MUSIC/releases/latest/download/NIGHT_MUSIC_0.2.0_Android_Landscape.apk) | 手机横屏版（约 620 KB），仅横屏（sensorLandscape），minSdk 24 / targetSdk 34 |
 
 > 为兼容 GitHub Release 的下载文件名，发布页中的两个文件分别命名为 `NIGHT_MUSIC_Setup_0.4.0.exe` 与 `NIGHT_MUSIC_0.2.0_Android_Landscape.apk`；它们对应 Windows 安装包 `NIGHT MUSIC Setup 0.4.0.exe` 和 Android 包 `NIGHT MUSIC_0.2.0_手机横屏版.apk`，文件内容未做改动。
 
