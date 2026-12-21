@@ -1,0 +1,10 @@
+{
+  "name": "night-music",
+  "productName": "NIGHT MUSIC",
+  "version": "0.1.0",
+  "description": "NIGHT MUSIC 0.1.0 desktop edition, rebuilt from the Android WebView APK",
+  "main": "main.js",
+  "private": true,
+  "author": "极夜之光工作室",
+  "license": "UNLICENSED"
+}
