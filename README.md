@@ -118,6 +118,16 @@ Windows 版用户数据保存在 `%APPDATA%\NIGHT MUSIC Native`，卸载不会�
 - 安装包制作：[Inno Setup](https://jrsoftware.org/isinfo.php)
 - 平台扫码登录协议参考：[guohuiyuan/music-lib](https://github.com/guohuiyuan/music-lib)（MIT，仅移植协议步骤，未引入其运行时依赖）
 
+## 仓库历史
+
+本仓库已合并保留早期 [Aase88/NIGHT-MUSIC](https://github.com/Aase88/NIGHT-MUSIC) 的提交历史：
+
+- `main` 分支包含完整的合并历史。`resources/app/` 保留了早期 Electron 版本的源码与资源（原 0.1.0），当前主线版本仍以本文档介绍的 0.4.0 / Android 0.2.0 构建为准。
+- `Android` 分支保留了原 Android 适配阶段的 `assets/www` 资源。
+- `0.1.0` 与 `v0.4.0` 的标签及发布记录均已保留，历史版本可在 [Releases](https://github.com/linyu1334/NIGHT-MUSIC/releases) 中查看。
+
+> `Aase88/NIGHT-MUSIC` 原仓库保持不变；本次合并将历史、资源与发布记录整合在本仓库中。
+
 ## 说明与已知限制
 
 - 本项目目前为测试版；在线曲库的可用性、VIP 曲目播放与歌词获取取决于对应平台接口、账号权益及自定义音源状态，不保证所有歌曲都能播放或长期可用。
