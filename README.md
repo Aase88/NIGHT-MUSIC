@@ -10,7 +10,7 @@ NIGHT MUSIC 是以极夜深色与高亮青柠/荧光绿为视觉语言的音乐�
 
 | 平台 | 当前版本 | 维护 / 提供者 | 说明 |
 | --- | --- | --- | --- |
-| Windows 原生版 | v0.4.0+ | [linyu1334](https://github.com/linyu1334/NIGHT-MUSIC) | C# / .NET 8 + WPF 原生重构，不依赖 Electron / WebView；三平台扫码登录、本地音乐、JS / 洛雪 LX 自定义音源 |
+| Windows 原生版 | v0.2.0+ | [linyu1334](https://github.com/linyu1334/NIGHT-MUSIC) | C# / .NET 8 + WPF 原生重构，不依赖 Electron / WebView；三平台扫码登录、本地音乐、JS / 洛雪 LX 自定义音源 |
 | Windows 早期版 | v0.1.0 | Aase88（本仓库） | Electron / WebView 套壳源码与便携版，保留作历史与基础参考 |
 | Android 版 | Beta1 / 持续适配 | Aase88 / NYEG 技术担当 | 基于原 APK 与 WebView 资源维护，做横屏/交互/歌词/界面修复 |
 
