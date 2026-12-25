@@ -37,7 +37,7 @@ NIGHT MUSIC 是以极夜深色与高亮青柠/荧光绿为视觉语言的音乐�
 ## 下载与 Releases
 
 - 本仓库 Releases：提供早期 Windows 便携版（v0.1.0）与 Android APK
-- Windows（原生 v0.1.0+）：可在 [linyu1334/NIGHT-MUSIC Releases](https://github.com/linyu1334/NIGHT-MUSIC/releases) 下载 `NIGHT_MUSIC_Setup_0.4.0.exe`
+- Windows（原生版）：可在 [linyu1334/NIGHT-MUSIC Releases](https://github.com/linyu1334/NIGHT-MUSIC/releases) 下载
 - Android：群文件 / Releases 获取 APK；安装未知应用记得允许
 
 ## 历史与说明
