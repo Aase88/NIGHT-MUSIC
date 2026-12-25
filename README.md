@@ -95,6 +95,7 @@ Windows 可在 PowerShell 中执行 `Get-FileHash .\NIGHT-MUSIC-0.2.6-Portable.e
 - **Aase88**：项目发起、Android 端适配与发布。
 - **linyu1334**：Windows 端重构与更新，本仓库共同维护者。
 - 本仓库的 `main` 分支已合并 `linyu1334/NIGHT-MUSIC` 的主线历史、界面截图与设计资料；`resources/app/` 保留早期 Electron / WebView 0.1.0 源码，`Android` 分支保留早期 Android 适配阶段资源。
+- 旧仓库 `linyu1334/NIGHT-MUSIC` 已设置为只读归档，并在 README 顶部保留了迁移说明；后续开发、发布与问题反馈统一在本仓库进行。
 - `assets/icon.png` 与 `docs/screenshots/`（收起侧边栏、平台扫码登录等）一并归档自 `linyu1334/NIGHT-MUSIC`，作为界面设计资料保留；实际发布内容以下载区与 Releases 为准。
 - 早期 `0.1.0` 的标签与发布记录、`linyu1334` 仓库的历史标签均予保留。
 
