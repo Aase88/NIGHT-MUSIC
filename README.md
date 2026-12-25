@@ -1,5 +1,5 @@
+![NIGHT MUSIC](splash.png)
 <div align="center">
-  <img src="assets/icon.png" width="112" alt="NIGHT MUSIC 图标" />
   <h1>NIGHT MUSIC</h1>
   <p><strong>把夜晚留给音乐。</strong></p>
   <p>极夜之光工作室（NYEG Studio）出品 · Windows 与 Android 音乐播放器</p>
@@ -12,7 +12,7 @@
 
 ---
 
-NIGHT MUSIC 是一个以极夜深色与高亮青柠 / 荧光绿为视觉语言的音乐播放器项目。Windows 端提供单文件便携版，包含迷你播放器、全局快捷键与桌面歌词；Android 端基于 WebView 容器维护手机横屏适配版。
+NIGHT MUSIC 是一个以极夜深色与荧光绿为视觉语言的音乐播放器项目。Windows 端提供单文件便携版，包含迷你播放器、全局快捷键与桌面歌词；Android 端基于 WebView 容器维护手机横屏适配版。
 
 本仓库由 **Aase88** 与 **linyu1334** 共同维护，是原 `Aase88/NIGHT-MUSIC` 与 `linyu1334/NIGHT-MUSIC` 两个仓库合并后的统一主仓库。
 
@@ -29,7 +29,7 @@ NIGHT MUSIC 是一个以极夜深色与高亮青柠 / 荧光绿为视觉语言�
 
 ## 最新更新
 
-### Windows 0.2.6
+### Windows 原生 0.2.6
 
 0.2.6 是播放兼容与歌词鼠标穿透修复版，包含 0.2.5 的全部功能。
 
